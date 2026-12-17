@@ -13,7 +13,7 @@ export default function HelloTestPage() {
               <div className="flex size-9 items-center justify-center rounded-full bg-[#1f1f1f] text-white">
                 <Sparkles className="size-4" fill="currentColor" />
               </div>
-              <span className="font-semibold tracking-tight">Nodebase</span>
+              <span className="font-semibold tracking-tight">aiaiaiaiaia</span>
             </div>
             <span className="rounded-full border border-black/8 px-3 py-1 text-xs font-medium text-black/50">
               Beta
