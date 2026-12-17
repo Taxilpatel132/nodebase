@@ -16,7 +16,7 @@ export default function HelloTestPage() {
               <span className="font-semibold tracking-tight">aiaiaiaiaia</span>
             </div>
             <span className="rounded-full border border-black/8 px-3 py-1 text-xs font-medium text-black/50">
-              Beta
+            testsssss
             </span>
           </div>
 
